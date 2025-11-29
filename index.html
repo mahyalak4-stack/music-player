@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Playlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- صفحه اول با لوگو و دکمه -->
+    <div id="home">
+        <div class="logo-container">
+            <img src="/images/logo.png" alt="Logo" class="logo">
+        </div>
+        <button id="enterBtn">Click to listen</button>
+    </div>
+
+    <!-- صفحه دوم با گرید آهنگ ها -->
+    <div id="playlist" class="hidden">
+        <h1>my playlist</h1>
+        <div class="grid-container" id="songsGrid"></div>
+        <audio id="audioPlayer" controls></audio>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
